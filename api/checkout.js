@@ -6,10 +6,10 @@ const PRODUCTS = {
   watch:       { name: 'Moissanite Watch Vendor',   amount: 2000 },
   shoes:       { name: 'Shoe Vendor',               amount: 2000 },
   clothing:    { name: 'Clothing Vendor',            amount: 2000 },
-  iphone:      { name: 'iPhone Vendor',             amount: 2000 },
+  supplement:  { name: 'Supplement Vendor',          amount: 2000 },
   glasses:     { name: 'Glasses Vendor',            amount: 2000 },
   cologne:     { name: 'Cologne Vendor',            amount: 2000 },
-  electronics: { name: 'Electronics Vendor',        amount: 2000 },
+  labubu:      { name: 'Labubu Vendor (Scannable)', amount: 2000 },
 };
 
 module.exports = async (req, res) => {

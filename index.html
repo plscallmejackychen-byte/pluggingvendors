@@ -345,10 +345,10 @@
       <div class="bundle-feature"><span class="check">✦</span> Watch Vendor</div>
       <div class="bundle-feature"><span class="check">✦</span> Shoe Vendor</div>
       <div class="bundle-feature"><span class="check">✦</span> Clothing Vendor</div>
-      <div class="bundle-feature"><span class="check">✦</span> iPhone Vendor</div>
+      <div class="bundle-feature"><span class="check">✦</span> Supplement Vendor</div>
       <div class="bundle-feature"><span class="check">✦</span> Glasses Vendor</div>
       <div class="bundle-feature"><span class="check">✦</span> Cologne Vendor</div>
-      <div class="bundle-feature"><span class="check">✦</span> Electronics Vendor</div>
+      <div class="bundle-feature"><span class="check">✦</span> Labubu Vendor</div>
     </div>
     <button class="btn-bundle" onclick="buyProduct('bundle', this)">BUY NOW — GET INSTANT ACCESS</button>
     <p class="bundle-guarantee">🔒 Secure payment · Instant delivery · All 8 vendors included</p>
@@ -397,12 +397,12 @@
       </div>
     </div>
     <div class="product-card fade-in">
-      <div class="product-img">📱</div>
+      <div class="product-img">💊</div>
       <div class="product-body">
         <span class="sale-badge">50% Off</span>
-        <div class="product-name">iPhone Vendor</div>
+        <div class="product-name">Supplement Vendor</div>
         <div class="price-row"><span class="price-new">$20</span><span class="price-old">$40</span></div>
-        <button class="btn-buy" onclick="buyProduct('iphone', this)">Buy Now</button>
+        <button class="btn-buy" onclick="buyProduct('supplement', this)">Buy Now</button>
       </div>
     </div>
     <div class="product-card fade-in">
@@ -424,12 +424,12 @@
       </div>
     </div>
     <div class="product-card fade-in">
-      <div class="product-img">⚡</div>
+      <div class="product-img">🧸</div>
       <div class="product-body">
-        <span class="sale-badge">50% Off</span>
-        <div class="product-name">Electronics Vendor</div>
+        <span class="sale-badge" style="background:#1a1a2e;color:#a78bfa;border-color:#a78bfa44;">📲 Scannable</span>
+        <div class="product-name">Labubu Vendor</div>
         <div class="price-row"><span class="price-new">$20</span><span class="price-old">$40</span></div>
-        <button class="btn-buy" onclick="buyProduct('electronics', this)">Buy Now</button>
+        <button class="btn-buy" onclick="buyProduct('labubu', this)">Buy Now</button>
       </div>
     </div>
   </div>
@@ -592,7 +592,7 @@
 
   // Social proof popup
   const names = ["Jordan M.","Aisha T.","Marcus L.","Destiny R.","Chris P.","Nadia S.","Jaylen K.","Brianna W.","Devon C.","Zara H."];
-  const popupProducts = ["All Vendor Bundle","Jewelry Vendor","Shoe Vendor","Clothing Vendor","Watch Vendor","Electronics Vendor"];
+  const popupProducts = ["All Vendor Bundle","Jewelry Vendor","Shoe Vendor","Clothing Vendor","Watch Vendor","Supplement Vendor","Labubu Vendor"];
   function showPopup() {
     const popup = document.getElementById('popup');
     const name = names[Math.floor(Math.random() * names.length)];
