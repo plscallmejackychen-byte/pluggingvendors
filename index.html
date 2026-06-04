@@ -119,7 +119,7 @@
   .product-card { background: var(--bg-2); border: 1px solid var(--border); border-radius: 16px; overflow: hidden; transition: border-color 0.2s, transform 0.2s; cursor: pointer; }
   .product-card:hover { border-color: var(--gold-border); transform: translateY(-2px); }
   .product-img { width: 100%; height: 160px; background: #000; display: flex; align-items: center; justify-content: center; font-size: 52px; position: relative; overflow: hidden; }
-  .product-img img { width: 100%; height: 100%; object-fit: cover; display: block; }
+  .product-img img { width: 100%; height: 100%; object-fit: contain; display: block; padding: 8px; }
   .product-body { padding: 16px; }
   .sale-badge { background: var(--gold-dim); color: var(--gold); font-size: 10px; font-weight: 700; padding: 3px 10px; border-radius: 20px; display: inline-block; margin-bottom: 8px; border: 1px solid var(--gold-border); text-transform: uppercase; letter-spacing: 0.5px; }
   .product-name { font-size: 15px; font-weight: 700; margin-bottom: 10px; }
@@ -407,7 +407,7 @@
       </div>
     </div>
     <div class="product-card fade-in">
-      <div class="product-img"><img src="/images/glasses.jpg" alt="Glasses Vendor"></div>
+      <div class="product-img"><img src="/images/glasses.jpeg" alt="Glasses Vendor"></div>
       <div class="product-body">
         <span class="sale-badge">50% Off</span>
         <div class="product-name">Glasses Vendor</div>
