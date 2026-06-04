@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Order Confirmed — Angel Vendors</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body { background: #000; color: #fff; font-family: 'Segoe UI', sans-serif; min-height: 100vh; display: flex; flex-direction: column; align-items: center; justify-content: center; padding: 24px; text-align: center; }
+  .check { font-size: 72px; margin-bottom: 24px; }
+  h1 { font-size: 36px; font-weight: 800; margin-bottom: 12px; color: #c9a84c; }
+  p { color: #888; font-size: 16px; max-width: 480px; line-height: 1.7; margin-bottom: 8px; }
+  .highlight { color: #c9a84c; }
+  .card { background: #0d0d0d; border: 1px solid #1f1f1f; border-radius: 16px; padding: 32px; max-width: 500px; width: 100%; margin-top: 32px; }
+  .card h2 { font-size: 18px; font-weight: 700; margin-bottom: 16px; }
+  .steps { text-align: left; }
+  .step { display: flex; gap: 14px; align-items: flex-start; margin-bottom: 16px; }
+  .step-num { background: #c9a84c; color: #000; font-weight: 700; font-size: 13px; width: 26px; height: 26px; border-radius: 50%; display: flex; align-items: center; justify-content: center; flex-shrink: 0; }
+  .step-text { color: #aaa; font-size: 14px; line-height: 1.5; }
+  .btn-home { display: inline-block; margin-top: 28px; background: #c9a84c; color: #000; text-decoration: none; border-radius: 10px; padding: 14px 36px; font-size: 15px; font-weight: 700; }
+  .btn-home:hover { background: #e0bc60; }
+</style>
+</head>
+<body>
+  <div class="check">✅</div>
+  <h1>Order Confirmed!</h1>
+  <p>Thank you for your purchase. Your vendor contact is on its way to your <span class="highlight">email inbox right now</span>.</p>
+  <p style="font-size:13px; color:#555; margin-top:8px;">Check your spam folder if you don't see it within 5 minutes.</p>
+
+  <div class="card">
+    <h2>What happens next?</h2>
+    <div class="steps">
+      <div class="step">
+        <div class="step-num">1</div>
+        <div class="step-text"><strong style="color:#fff;">Check your email</strong> — Your vendor contact details have been sent to the email you used at checkout.</div>
+      </div>
+      <div class="step">
+        <div class="step-num">2</div>
+        <div class="step-text"><strong style="color:#fff;">Reach out to the vendor</strong> — Contact them directly to place your first wholesale order.</div>
+      </div>
+      <div class="step">
+        <div class="step-num">3</div>
+        <div class="step-text"><strong style="color:#fff;">Start reselling</strong> — List the products and start making money. It's that simple.</div>
+      </div>
+    </div>
+  </div>
+
+  <a class="btn-home" href="/">Browse More Vendors</a>
+</body>
+</html>

@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Angel Vendors - Premium Supplier Contacts</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body { background: #000; color: #fff; font-family: 'Segoe UI', sans-serif; }
+  .marquee-wrap { background: #111; padding: 10px 0; overflow: hidden; border-bottom: 1px solid #222; }
+  .marquee { display: flex; gap: 60px; animation: marquee 20s linear infinite; white-space: nowrap; }
+  .marquee span { color: #c9a84c; font-size: 13px; font-weight: 500; }
+  @keyframes marquee { from { transform: translateX(0); } to { transform: translateX(-50%); } }
+  nav { display: flex; justify-content: space-between; align-items: center; padding: 16px 32px; border-bottom: 1px solid #1a1a1a; background: #000; position: sticky; top: 0; z-index: 100; }
+  .logo { font-size: 22px; font-weight: 700; color: #c9a84c; letter-spacing: 1px; }
+  .nav-links { display: flex; gap: 24px; }
+  .nav-links a { color: #aaa; text-decoration: none; font-size: 14px; }
+  .nav-links a:hover { color: #c9a84c; }
+  .hero { text-align: center; padding: 60px 20px 40px; background: linear-gradient(180deg, #0a0a0a 0%, #000 100%); }
+  .hero-badge { background: #1a1a1a; border: 1px solid #c9a84c44; color: #c9a84c; padding: 6px 18px; border-radius: 20px; font-size: 13px; display: inline-block; margin-bottom: 20px; }
+  .hero h1 { font-size: 42px; font-weight: 800; line-height: 1.2; margin-bottom: 16px; }
+  .hero h1 span { color: #c9a84c; }
+  .hero p { color: #888; font-size: 16px; max-width: 500px; margin: 0 auto 30px; }
+  .trust-row { display: flex; justify-content: center; gap: 32px; flex-wrap: wrap; margin-bottom: 40px; }
+  .trust-item { text-align: center; }
+  .trust-item .num { font-size: 22px; font-weight: 700; color: #c9a84c; }
+  .trust-item .label { font-size: 12px; color: #666; }
+  .countdown { background: #111; border: 1px solid #222; border-radius: 12px; padding: 16px 32px; display: inline-flex; align-items: center; gap: 16px; margin-bottom: 40px; flex-wrap: wrap; justify-content: center; }
+  .countdown .cd-label { color: #888; font-size: 13px; }
+  .cd-timer { display: flex; gap: 12px; }
+  .cd-box { background: #1a1a1a; border: 1px solid #333; border-radius: 8px; padding: 8px 14px; text-align: center; }
+  .cd-box .num { font-size: 20px; font-weight: 700; color: #c9a84c; display: block; }
+  .cd-box .unit { font-size: 10px; color: #555; }
+  .section-title { text-align: center; font-size: 28px; font-weight: 700; margin-bottom: 8px; }
+  .section-sub { text-align: center; color: #666; font-size: 14px; margin-bottom: 36px; }
+  .products { padding: 40px 24px; max-width: 1100px; margin: 0 auto; }
+  .product-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 20px; }
+  .product-card { background: #0d0d0d; border: 1px solid #1f1f1f; border-radius: 14px; overflow: hidden; transition: border-color 0.2s; }
+  .product-card:hover { border-color: #c9a84c55; }
+  .product-img { width: 100%; height: 160px; background: #1a1a1a; display: flex; align-items: center; justify-content: center; font-size: 48px; }
+  .product-body { padding: 16px; }
+  .sale-badge { background: #c9a84c22; color: #c9a84c; font-size: 11px; padding: 3px 10px; border-radius: 20px; display: inline-block; margin-bottom: 8px; border: 1px solid #c9a84c44; }
+  .product-name { font-size: 15px; font-weight: 600; margin-bottom: 8px; }
+  .price-row { display: flex; align-items: center; gap: 10px; margin-bottom: 14px; }
+  .price-new { font-size: 18px; font-weight: 700; color: #c9a84c; }
+  .price-old { font-size: 14px; color: #444; text-decoration: line-through; }
+  .btn-buy { width: 100%; background: #c9a84c; color: #000; border: none; border-radius: 8px; padding: 10px; font-size: 14px; font-weight: 700; cursor: pointer; transition: background 0.2s; }
+  .btn-buy:hover { background: #e0bc60; }
+  .bundle-card { background: #0d0d0d; border: 2px solid #c9a84c; border-radius: 16px; padding: 28px; max-width: 500px; margin: 0 auto 40px; text-align: center; }
+  .bundle-card .best-deal { background: #c9a84c; color: #000; font-size: 12px; font-weight: 700; padding: 4px 14px; border-radius: 20px; display: inline-block; margin-bottom: 16px; }
+  .bundle-card h3 { font-size: 22px; font-weight: 700; margin-bottom: 8px; }
+  .bundle-card .bundle-price { font-size: 32px; font-weight: 800; color: #c9a84c; }
+  .bundle-card .bundle-old { font-size: 16px; color: #444; text-decoration: line-through; margin-left: 8px; }
+  .bundle-card p { color: #666; font-size: 13px; margin: 10px 0 20px; }
+  .btn-bundle { background: #c9a84c; color: #000; border: none; border-radius: 10px; padding: 14px 40px; font-size: 16px; font-weight: 700; cursor: pointer; width: 100%; }
+  .btn-bundle:hover { background: #e0bc60; }
+  .reviews { background: #050505; padding: 60px 24px; }
+  .reviews-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 20px; max-width: 1000px; margin: 0 auto; }
+  .review-card { background: #0d0d0d; border: 1px solid #1f1f1f; border-radius: 14px; padding: 20px; }
+  .stars { color: #c9a84c; font-size: 16px; margin-bottom: 10px; }
+  .review-text { color: #aaa; font-size: 14px; line-height: 1.6; margin-bottom: 14px; }
+  .reviewer { font-size: 13px; color: #666; }
+  .faq { padding: 60px 24px; max-width: 700px; margin: 0 auto; }
+  .faq-item { border-bottom: 1px solid #1a1a1a; padding: 18px 0; }
+  .faq-q { font-size: 15px; font-weight: 600; cursor: pointer; display: flex; justify-content: space-between; align-items: center; }
+  .faq-q:hover { color: #c9a84c; }
+  .faq-a { color: #777; font-size: 14px; line-height: 1.7; margin-top: 12px; display: none; }
+  .faq-a.open { display: block; }
+  .cta { text-align: center; padding: 60px 24px; background: #050505; }
+  .cta h2 { font-size: 32px; font-weight: 800; margin-bottom: 12px; }
+  .cta h2 span { color: #c9a84c; }
+  .cta p { color: #666; margin-bottom: 28px; }
+  .btn-cta { background: #c9a84c; color: #000; border: none; border-radius: 10px; padding: 16px 48px; font-size: 16px; font-weight: 700; cursor: pointer; }
+  .btn-cta:hover { background: #e0bc60; }
+  .footer { background: #000; border-top: 1px solid #1a1a1a; padding: 24px; text-align: center; }
+  .footer-links { display: flex; justify-content: center; gap: 24px; margin-bottom: 12px; flex-wrap: wrap; }
+  .footer-links a { color: #555; text-decoration: none; font-size: 13px; }
+  .footer-links a:hover { color: #c9a84c; }
+  .footer p { color: #333; font-size: 12px; }
+  .popup { position: fixed; bottom: 20px; left: 20px; background: #111; border: 1px solid #2a2a2a; border-radius: 12px; padding: 14px 18px; display: flex; align-items: center; gap: 12px; z-index: 999; animation: slideIn 0.4s ease; max-width: 280px; }
+  @keyframes slideIn { from { transform: translateX(-120%); opacity: 0; } to { transform: translateX(0); opacity: 1; } }
+  .popup-icon { width: 36px; height: 36px; background: #c9a84c22; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 18px; flex-shrink: 0; }
+  .popup-text { font-size: 13px; }
+  .popup-text strong { color: #c9a84c; }
+  .popup-text span { color: #666; font-size: 12px; display: block; }
+  .payment-section { background: #0a0a0a; padding: 40px 24px; text-align: center; border-top: 1px solid #1a1a1a; }
+  .payment-icons { display: flex; justify-content: center; gap: 16px; flex-wrap: wrap; margin-top: 16px; }
+  .payment-pill { background: #111; border: 1px solid #222; border-radius: 8px; padding: 8px 18px; font-size: 13px; color: #888; }
+</style>
+</head>
+<body>
+
+<div class="marquee-wrap">
+  <div class="marquee">
+    <span>⭐ 11,000+ Happy Customers</span>
+    <span>💰 Vendors That Made Us $100K/Month</span>
+    <span>🔥 Best Vendors In The Game</span>
+    <span>✅ Instant Access After Purchase</span>
+    <span>🌍 Ships Worldwide</span>
+    <span>⭐ Rated 4.98/5 Stars</span>
+    <span>⭐ 11,000+ Happy Customers</span>
+    <span>💰 Vendors That Made Us $100K/Month</span>
+    <span>🔥 Best Vendors In The Game</span>
+    <span>✅ Instant Access After Purchase</span>
+    <span>🌍 Ships Worldwide</span>
+    <span>⭐ Rated 4.98/5 Stars</span>
+  </div>
+</div>
+
+<nav>
+  <div class="logo">ANGEL VENDORS</div>
+  <div class="nav-links">
+    <a href="#">Vendors</a>
+    <a href="#">Support</a>
+    <a href="#">Refund Policy</a>
+    <a href="#">Privacy</a>
+  </div>
+</nav>
+
+<div class="hero">
+  <div class="hero-badge">⚡ Limited Time — Prices Increasing Soon</div>
+  <h1>Access The Vendors That<br>Made Us <span>$100K/Month</span></h1>
+  <p>Get instant access to the world's best suppliers. Trusted by thousands of resellers worldwide.</p>
+  <div class="trust-row">
+    <div class="trust-item"><div class="num">11,000+</div><div class="label">Happy Customers</div></div>
+    <div class="trust-item"><div class="num">4.98/5 ★</div><div class="label">Average Rating</div></div>
+    <div class="trust-item"><div class="num">127</div><div class="label">Live Viewers</div></div>
+    <div class="trust-item"><div class="num">$100K/mo</div><div class="label">Top Reseller Revenue</div></div>
+  </div>
+  <div class="countdown">
+    <span class="cd-label">Price increasing in:</span>
+    <div class="cd-timer">
+      <div class="cd-box"><span class="num" id="cd-h">02</span><span class="unit">HRS</span></div>
+      <div class="cd-box"><span class="num" id="cd-m">47</span><span class="unit">MIN</span></div>
+      <div class="cd-box"><span class="num" id="cd-s">33</span><span class="unit">SEC</span></div>
+    </div>
+  </div>
+</div>
+
+<div class="products">
+  <div class="bundle-card">
+    <span class="best-deal">BEST DEAL</span>
+    <h3>All Vendor Bundle</h3>
+    <div><span class="bundle-price">$50</span><span class="bundle-old">$200</span></div>
+    <p>Get ALL vendors in one package — jewelry, watches, clothing, shoes, cologne, electronics & more. Save 75%!</p>
+    <button class="btn-bundle" onclick="alert('Add your Stripe payment link here!')">BUY NOW — GET INSTANT ACCESS</button>
+  </div>
+
+  <div class="section-title">Individual Vendors</div>
+  <div class="section-sub">Each $20 — Instant delivery to your email</div>
+
+  <div class="product-grid">
+    <div class="product-card">
+      <div class="product-img">💎</div>
+      <div class="product-body">
+        <span class="sale-badge">SALE</span>
+        <div class="product-name">Jewelry Vendor</div>
+        <div class="price-row"><span class="price-new">$20</span><span class="price-old">$40</span></div>
+        <button class="btn-buy" onclick="alert('Add your Stripe payment link here!')">BUY NOW</button>
+      </div>
+    </div>
+    <div class="product-card">
+      <div class="product-img">⌚</div>
+      <div class="product-body">
+        <span class="sale-badge">SALE</span>
+        <div class="product-name">Moissanite Watch Vendor</div>
+        <div class="price-row"><span class="price-new">$20</span><span class="price-old">$40</span></div>
+        <button class="btn-buy" onclick="alert('Add your Stripe payment link here!')">BUY NOW</button>
+      </div>
+    </div>
+    <div class="product-card">
+      <div class="product-img">👟</div>
+      <div class="product-body">
+        <span class="sale-badge">SALE</span>
+        <div class="product-name">Shoe Vendor</div>
+        <div class="price-row"><span class="price-new">$20</span><span class="price-old">$40</span></div>
+        <button class="btn-buy" onclick="alert('Add your Stripe payment link here!')">BUY NOW</button>
+      </div>
+    </div>
+    <div class="product-card">
+      <div class="product-img">👕</div>
+      <div class="product-body">
+        <span class="sale-badge">SALE</span>
+        <div class="product-name">Clothing Vendor</div>
+        <div class="price-row"><span class="price-new">$20</span><span class="price-old">$40</span></div>
+        <button class="btn-buy" onclick="alert('Add your Stripe payment link here!')">BUY NOW</button>
+      </div>
+    </div>
+    <div class="product-card">
+      <div class="product-img">📱</div>
+      <div class="product-body">
+        <span class="sale-badge">SALE</span>
+        <div class="product-name">iPhone Vendor</div>
+        <div class="price-row"><span class="price-new">$20</span><span class="price-old">$40</span></div>
+        <button class="btn-buy" onclick="alert('Add your Stripe payment link here!')">BUY NOW</button>
+      </div>
+    </div>
+    <div class="product-card">
+      <div class="product-img">🕶️</div>
+      <div class="product-body">
+        <span class="sale-badge">SALE</span>
+        <div class="product-name">Glasses Vendor</div>
+        <div class="price-row"><span class="price-new">$20</span><span class="price-old">$40</span></div>
+        <button class="btn-buy" onclick="alert('Add your Stripe payment link here!')">BUY NOW</button>
+      </div>
+    </div>
+    <div class="product-card">
+      <div class="product-img">🌸</div>
+      <div class="product-body">
+        <span class="sale-badge">SALE</span>
+        <div class="product-name">Cologne Vendor</div>
+        <div class="price-row"><span class="price-new">$20</span><span class="price-old">$40</span></div>
+        <button class="btn-buy" onclick="alert('Add your Stripe payment link here!')">BUY NOW</button>
+      </div>
+    </div>
+    <div class="product-card">
+      <div class="product-img">⚡</div>
+      <div class="product-body">
+        <span class="sale-badge">SALE</span>
+        <div class="product-name">Electronics Vendor</div>
+        <div class="price-row"><span class="price-new">$20</span><span class="price-old">$40</span></div>
+        <button class="btn-buy" onclick="alert('Add your Stripe payment link here!')">BUY NOW</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="reviews">
+  <div class="section-title">Customer Reviews</div>
+  <div class="section-sub">What our resellers are saying</div>
+  <div class="reviews-grid">
+    <div class="review-card">
+      <div class="stars">★★★★★</div>
+      <div class="review-text">These vendors completely changed my business! I went from struggling to hitting $10K months consistently. The quality is unmatched and my customers keep coming back.</div>
+      <div class="reviewer">— Marcus J. ✅ Verified Purchase</div>
+    </div>
+    <div class="review-card">
+      <div class="stars">★★★★★</div>
+      <div class="review-text">I was skeptical at first but after my first order I was blown away. Fast shipping, great communication, and the profit margins are incredible. Already recommended to 3 friends!</div>
+      <div class="reviewer">— Sarah C. ✅ Verified Purchase</div>
+    </div>
+    <div class="review-card">
+      <div class="stars">★★★★★</div>
+      <div class="review-text">Best investment I've made for my reselling business. Made my money back in the first week. Angel Vendors is the real deal — don't sleep on this!</div>
+      <div class="reviewer">— Tyler R. ✅ Verified Purchase</div>
+    </div>
+  </div>
+</div>
+
+<div class="faq">
+  <div class="section-title">Frequently Asked Questions</div>
+  <div class="section-sub" style="margin-bottom:32px;">Everything you need to know</div>
+  <div class="faq-item">
+    <div class="faq-q" onclick="toggleFaq(this)">What do I get when I buy a vendor? <span>+</span></div>
+    <div class="faq-a">You get instant access to a trusted, reliable supplier that sells quality products at competitive wholesale prices. This allows you to source items efficiently and resell at a profit.</div>
+  </div>
+  <div class="faq-item">
+    <div class="faq-q" onclick="toggleFaq(this)">How will I receive access? <span>+</span></div>
+    <div class="faq-a">Once you complete your purchase, the supplier contact is INSTANTLY sent to your email and available on the order confirmation page.</div>
+  </div>
+  <div class="faq-item">
+    <div class="faq-q" onclick="toggleFaq(this)">How long does shipping take? <span>+</span></div>
+    <div class="faq-a">Shipping times range from 2–7 days. The most common shipment time is about a week. You can ask the suppliers directly for accurate times.</div>
+  </div>
+  <div class="faq-item">
+    <div class="faq-q" onclick="toggleFaq(this)">Do suppliers ship worldwide? <span>+</span></div>
+    <div class="faq-a">Yes! All suppliers ship worldwide regardless of your location.</div>
+  </div>
+  <div class="faq-item">
+    <div class="faq-q" onclick="toggleFaq(this)">What if I can't find my order? <span>+</span></div>
+    <div class="faq-a">Your order is available immediately after checkout and an email is sent instantly. If you still can't find it, contact our support and we will personally help you.</div>
+  </div>
+</div>
+
+<div class="payment-section">
+  <div class="section-title" style="font-size:20px;">Secure Payment</div>
+  <div style="color:#666;font-size:13px;margin-top:6px;">All transactions are 100% secure and encrypted</div>
+  <div class="payment-icons">
+    <span class="payment-pill">💳 Credit Card</span>
+    <span class="payment-pill">🔒 Stripe Secure</span>
+    <span class="payment-pill">🍎 Apple Pay</span>
+    <span class="payment-pill">🅖 Google Pay</span>
+    <span class="payment-pill">📦 Instant Delivery</span>
+  </div>
+</div>
+
+<div class="cta">
+  <h2>Start Making Money <span>Today</span></h2>
+  <p>Get access to the world's best vendors and start your reselling journey.</p>
+  <button class="btn-cta">Get Instant Access</button>
+</div>
+
+<div class="footer">
+  <div class="footer-links">
+    <a href="#">Home</a>
+    <a href="#">Support</a>
+    <a href="#">Refund Policy</a>
+    <a href="#">Privacy Policy</a>
+    <a href="#">Terms of Service</a>
+  </div>
+  <p>© 2025 Angel Vendors. All rights reserved. | Plugging Resell Brand</p>
+</div>
+
+<div class="popup" id="popup" style="display:none;">
+  <div class="popup-icon">🛒</div>
+  <div class="popup-text"><strong id="popup-name">Jordan M.</strong> just purchased the All Vendor Bundle!<span>2 minutes ago</span></div>
+</div>
+
+<script>
+  const names = ["Jordan M.","Aisha T.","Marcus L.","Destiny R.","Chris P.","Nadia S.","Jaylen K.","Brianna W.","Devon C.","Zara H."];
+  const products = ["All Vendor Bundle","Jewelry Vendor","Shoe Vendor","Clothing Vendor","Watch Vendor","Electronics Vendor"];
+  function showPopup() {
+    const popup = document.getElementById('popup');
+    const name = names[Math.floor(Math.random()*names.length)];
+    const prod = products[Math.floor(Math.random()*products.length)];
+    document.getElementById('popup-name').textContent = name;
+    popup.querySelector('.popup-text').innerHTML = '<strong>'+name+'</strong> just purchased the '+prod+'!<span>Just now</span>';
+    popup.style.display = 'flex';
+    setTimeout(()=>{ popup.style.display='none'; }, 4000);
+  }
+  setTimeout(showPopup, 2000);
+  setInterval(showPopup, 12000);
+
+  let total = 2*60*60 + 47*60 + 33;
+  function tick() {
+    if(total <= 0) { total = 3*60*60; }
+    total--;
+    const h = Math.floor(total/3600);
+    const m = Math.floor((total%3600)/60);
+    const s = total%60;
+    document.getElementById('cd-h').textContent = String(h).padStart(2,'0');
+    document.getElementById('cd-m').textContent = String(m).padStart(2,'0');
+    document.getElementById('cd-s').textContent = String(s).padStart(2,'0');
+  }
+  setInterval(tick, 1000);
+
+  function toggleFaq(el) {
+    const ans = el.nextElementSibling;
+    const isOpen = ans.classList.contains('open');
+    document.querySelectorAll('.faq-a').forEach(a=>a.classList.remove('open'));
+    document.querySelectorAll('.faq-q span').forEach(s=>s.textContent='+');
+    if(!isOpen) { ans.classList.add('open'); el.querySelector('span').textContent='-'; }
+  }
+</script>
+</body>
+</html>
