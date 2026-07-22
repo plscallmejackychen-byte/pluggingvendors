@@ -39,7 +39,7 @@
   .nav-links { display: flex; gap: 28px; align-items: center; }
   .nav-links a { color: #888; text-decoration: none; font-size: 13px; font-weight: 500; transition: color 0.2s; }
   .nav-links a:hover { color: var(--gold); }
-  .nav-cta { background: var(--gold) !important; color: #000 !important; padding: 8px 18px; border-radius: 8px; font-weight: 700 !important; font-size: 13px !important; transition: background 0.2s !important; cursor: pointer; border: none; }
+  .nav-cta { background: var(--gold) !important; color: #000 !important; padding: 8px 18px; border-radius: 8px; font-weight: 700 !important; font-size: 13px !important; transition: background 0.2s !important; cursor: pointer; border: none; display: inline-block; text-decoration: none; }
   .nav-cta:hover { background: var(--gold-light) !important; }
   .hamburger { display: none; flex-direction: column; gap: 5px; cursor: pointer; padding: 4px; }
   .hamburger span { display: block; width: 22px; height: 2px; background: #888; border-radius: 2px; transition: 0.3s; }
@@ -55,7 +55,7 @@
   .hero h1 span { color: var(--gold); }
   .hero-sub { color: #777; font-size: 17px; max-width: 460px; margin: 0 auto 36px; line-height: 1.6; font-weight: 400; }
   .hero-btns { display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; margin-bottom: 48px; }
-  .btn-primary { background: var(--gold); color: #000; border: none; border-radius: 10px; padding: 14px 32px; font-size: 15px; font-weight: 800; cursor: pointer; transition: background 0.2s, transform 0.15s; font-family: inherit; }
+  .btn-primary { background: var(--gold); color: #000; border: none; border-radius: 10px; padding: 14px 32px; font-size: 15px; font-weight: 800; cursor: pointer; transition: background 0.2s, transform 0.15s; font-family: inherit; display: inline-block; text-decoration: none; text-align: center; }
   .btn-primary:hover:not(:disabled) { background: var(--gold-light); transform: translateY(-1px); }
   .btn-secondary { background: transparent; color: var(--text-2); border: 1px solid #2a2a2a; border-radius: 10px; padding: 14px 28px; font-size: 15px; font-weight: 600; cursor: pointer; transition: border-color 0.2s, color 0.2s; font-family: inherit; text-decoration: none; display: inline-flex; align-items: center; }
   .btn-secondary:hover { border-color: var(--gold-border); color: var(--gold); }
@@ -106,7 +106,7 @@
   .bundle-features { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-bottom: 24px; text-align: left; }
   .bundle-feature { display: flex; align-items: center; gap: 8px; font-size: 13px; color: var(--text-2); }
   .bundle-feature .check { color: var(--gold); font-size: 14px; flex-shrink: 0; }
-  .btn-bundle { background: var(--gold); color: #000; border: none; border-radius: 12px; padding: 16px 40px; font-size: 16px; font-weight: 800; cursor: pointer; width: 100%; transition: background 0.2s, transform 0.15s; font-family: inherit; letter-spacing: 0.3px; }
+  .btn-bundle { background: var(--gold); color: #000; border: none; border-radius: 12px; padding: 16px 40px; font-size: 16px; font-weight: 800; cursor: pointer; width: 100%; transition: background 0.2s, transform 0.15s; font-family: inherit; letter-spacing: 0.3px; display: inline-block; text-decoration: none; text-align: center; box-sizing: border-box; }
   .btn-bundle:hover:not(:disabled) { background: var(--gold-light); transform: translateY(-1px); }
   .btn-bundle:disabled { opacity: 0.6; cursor: not-allowed; }
   .bundle-guarantee { color: #555; font-size: 12px; margin-top: 12px; }
@@ -126,7 +126,7 @@
   .price-row { display: flex; align-items: center; gap: 8px; margin-bottom: 14px; }
   .price-new { font-size: 20px; font-weight: 900; color: var(--gold); letter-spacing: -0.5px; }
   .price-old { font-size: 14px; color: #333; text-decoration: line-through; }
-  .btn-buy { width: 100%; background: #111; color: var(--text); border: 1px solid var(--border); border-radius: 8px; padding: 10px; font-size: 13px; font-weight: 700; cursor: pointer; transition: background 0.2s, border-color 0.2s; font-family: inherit; }
+  .btn-buy { width: 100%; background: #111; color: var(--text); border: 1px solid var(--border); border-radius: 8px; padding: 10px; font-size: 13px; font-weight: 700; cursor: pointer; transition: background 0.2s, border-color 0.2s; font-family: inherit; display: inline-block; text-decoration: none; text-align: center; box-sizing: border-box; }
   .btn-buy:hover:not(:disabled) { background: var(--gold); color: #000; border-color: var(--gold); }
   .btn-buy:disabled { opacity: 0.6; cursor: not-allowed; }
 
@@ -193,9 +193,6 @@
   .mobile-sticky { display: none; position: fixed; bottom: 0; left: 0; right: 0; background: var(--bg-2); border-top: 1px solid var(--border); padding: 12px 20px; z-index: 300; }
   .mobile-sticky .btn-primary { width: 100%; }
 
-  /* ERROR */
-  .error-toast { position: fixed; bottom: 24px; right: 24px; background: #1a0000; border: 1px solid #ff4444; border-radius: 10px; padding: 14px 18px; color: #ff8888; font-size: 13px; z-index: 9999; display: none; font-weight: 500; }
-
   /* FADE IN */
   .fade-in { opacity: 0; transform: translateY(20px); transition: opacity 0.6s ease, transform 0.6s ease; }
   .fade-in.visible { opacity: 1; transform: translateY(0); }
@@ -226,14 +223,14 @@
     <span>✅ Instant Access After Purchase</span>
     <span>🌍 Ships Worldwide</span>
     <span>⭐ Rated 4.98/5 Stars</span>
-    <span>🔒 Stripe Secured Checkout</span>
+    <span>🔒 Whop Secured Checkout</span>
     <span>⭐ 11,000+ Happy Customers</span>
     <span>💰 Vendors That Generated $100K/Month</span>
     <span>🔥 Best Vendors In The Game</span>
     <span>✅ Instant Access After Purchase</span>
     <span>🌍 Ships Worldwide</span>
     <span>⭐ Rated 4.98/5 Stars</span>
-    <span>🔒 Stripe Secured Checkout</span>
+    <span>🔒 Whop Secured Checkout</span>
   </div>
 </div>
 
@@ -244,7 +241,7 @@
     <a href="#how-it-works">How It Works</a>
     <a href="#reviews">Reviews</a>
     <a href="#faq">FAQ</a>
-    <button class="nav-cta" onclick="buyProduct('bundle', this)">Get Access — $50</button>
+    <a class="nav-cta" href="https://whop.com/checkout/plan_J86boNQ1Ir629">Get Access — $50</a>
   </div>
   <div class="hamburger" onclick="toggleMenu()" id="hamburger">
     <span></span><span></span><span></span>
@@ -263,7 +260,7 @@
   <h1>The Vendors That<br>Made Us <span>$100K/Month</span></h1>
   <p class="hero-sub">Get instant access to the world's best wholesale suppliers. Trusted by thousands of resellers globally.</p>
   <div class="hero-btns">
-    <button class="btn-primary" onclick="buyProduct('bundle', this)">Get All Vendors — $50</button>
+    <a class="btn-primary" href="https://whop.com/checkout/plan_J86boNQ1Ir629">Get All Vendors — $50</a>
     <a class="btn-secondary" href="#vendors">View Individual Vendors</a>
   </div>
   <div class="stats">
@@ -298,7 +295,7 @@
     <div class="step-card fade-in" data-step="Step 1">
       <div class="step-icon">🛒</div>
       <h3>Purchase a Vendor</h3>
-      <p>Choose from individual vendor contacts or grab the full bundle for maximum savings. Secure checkout powered by Stripe.</p>
+      <p>Choose from individual vendor contacts or grab the full bundle for maximum savings. Secure checkout powered by Whop.</p>
     </div>
     <div class="step-card fade-in" data-step="Step 2">
       <div class="step-icon">📧</div>
@@ -320,7 +317,7 @@
     <div class="trust-badge"><span class="icon">⚡</span> Instant Email Delivery</div>
     <div class="trust-badge"><span class="icon">🌍</span> Worldwide Suppliers</div>
     <div class="trust-badge"><span class="icon">⭐</span> 4.98 / 5 Star Rating</div>
-    <div class="trust-badge"><span class="icon">💳</span> Stripe Secured</div>
+    <div class="trust-badge"><span class="icon">💳</span> Whop Secured</div>
   </div>
 </div>
 
@@ -351,7 +348,7 @@
       <div class="bundle-feature"><span class="check">✦</span> Cologne Vendor</div>
       <div class="bundle-feature"><span class="check">✦</span> Labubu Vendor</div>
     </div>
-    <button class="btn-bundle" onclick="buyProduct('bundle', this)">BUY NOW — GET INSTANT ACCESS</button>
+    <a class="btn-bundle" href="https://whop.com/checkout/plan_J86boNQ1Ir629">BUY NOW — GET INSTANT ACCESS</a>
     <p class="bundle-guarantee">🔒 Secure payment · Instant delivery · All 8 vendors included</p>
   </div>
 
@@ -367,7 +364,7 @@
         <span class="sale-badge">50% Off</span>
         <div class="product-name">Jewelry Vendor</div>
         <div class="price-row"><span class="price-new">$20</span><span class="price-old">$40</span></div>
-        <button class="btn-buy" onclick="buyProduct('jewelry', this)">Buy Now</button>
+        <a class="btn-buy" href="https://whop.com/checkout/plan_gAq6V3lFiS7dN">Buy Now</a>
       </div>
     </div>
     <div class="product-card fade-in">
@@ -376,7 +373,7 @@
         <span class="sale-badge">50% Off</span>
         <div class="product-name">Moissanite Watch Vendor</div>
         <div class="price-row"><span class="price-new">$20</span><span class="price-old">$40</span></div>
-        <button class="btn-buy" onclick="buyProduct('watch', this)">Buy Now</button>
+        <a class="btn-buy" href="https://whop.com/checkout/plan_66tMQ0MZh6Yxk">Buy Now</a>
       </div>
     </div>
     <div class="product-card fade-in">
@@ -385,7 +382,7 @@
         <span class="sale-badge">50% Off</span>
         <div class="product-name">Shoe Vendor</div>
         <div class="price-row"><span class="price-new">$20</span><span class="price-old">$40</span></div>
-        <button class="btn-buy" onclick="buyProduct('shoes', this)">Buy Now</button>
+        <a class="btn-buy" href="https://whop.com/checkout/plan_66vjQeaIZ1FJr">Buy Now</a>
       </div>
     </div>
     <div class="product-card fade-in">
@@ -394,7 +391,7 @@
         <span class="sale-badge">50% Off</span>
         <div class="product-name">Clothing Vendor</div>
         <div class="price-row"><span class="price-new">$20</span><span class="price-old">$40</span></div>
-        <button class="btn-buy" onclick="buyProduct('clothing', this)">Buy Now</button>
+        <a class="btn-buy" href="https://whop.com/checkout/plan_DJzZQ192wdazW">Buy Now</a>
       </div>
     </div>
     <div class="product-card fade-in">
@@ -403,7 +400,7 @@
         <span class="sale-badge">50% Off</span>
         <div class="product-name">Supplement Vendor</div>
         <div class="price-row"><span class="price-new">$20</span><span class="price-old">$40</span></div>
-        <button class="btn-buy" onclick="buyProduct('supplement', this)">Buy Now</button>
+        <a class="btn-buy" href="https://whop.com/checkout/plan_IZygm4OnR9Pvb">Buy Now</a>
       </div>
     </div>
     <div class="product-card fade-in">
@@ -412,7 +409,7 @@
         <span class="sale-badge">50% Off</span>
         <div class="product-name">Glasses Vendor</div>
         <div class="price-row"><span class="price-new">$20</span><span class="price-old">$40</span></div>
-        <button class="btn-buy" onclick="buyProduct('glasses', this)">Buy Now</button>
+        <a class="btn-buy" href="https://whop.com/checkout/plan_Va2BvVYz6xfLW">Buy Now</a>
       </div>
     </div>
     <div class="product-card fade-in">
@@ -421,7 +418,7 @@
         <span class="sale-badge">50% Off</span>
         <div class="product-name">Cologne Vendor</div>
         <div class="price-row"><span class="price-new">$20</span><span class="price-old">$40</span></div>
-        <button class="btn-buy" onclick="buyProduct('cologne', this)">Buy Now</button>
+        <a class="btn-buy" href="https://whop.com/checkout/plan_MDDSLdmYSqmoW">Buy Now</a>
       </div>
     </div>
     <div class="product-card fade-in">
@@ -430,7 +427,7 @@
         <span class="sale-badge">50% Off</span>
         <div class="product-name" style="display:flex;align-items:center;gap:8px;">Labubu Vendor <span style="background:#1a1a2e;color:#a78bfa;border:1px solid #a78bfa44;font-size:10px;font-weight:700;padding:2px 8px;border-radius:20px;white-space:nowrap;">📲 Scannable</span></div>
         <div class="price-row"><span class="price-new">$20</span><span class="price-old">$40</span></div>
-        <button class="btn-buy" onclick="buyProduct('labubu', this)">Buy Now</button>
+        <a class="btn-buy" href="https://whop.com/checkout/plan_GHAia3k7YGqvD">Buy Now</a>
       </div>
     </div>
   </div>
@@ -515,10 +512,10 @@
 <!-- PAYMENT -->
 <div class="payment-section fade-in">
   <div class="payment-title">100% Secure Checkout</div>
-  <div class="payment-sub">Your payment is encrypted and processed securely by Stripe</div>
+  <div class="payment-sub">Your payment is encrypted and processed securely by Whop</div>
   <div class="payment-icons">
     <span class="payment-pill">💳 Credit &amp; Debit</span>
-    <span class="payment-pill">🔒 Stripe Secure</span>
+    <span class="payment-pill">🔒 Whop Secure</span>
     <span class="payment-pill">🍎 Apple Pay</span>
     <span class="payment-pill">🅖 Google Pay</span>
     <span class="payment-pill">📦 Instant Delivery</span>
@@ -529,7 +526,7 @@
 <div class="cta-section">
   <h2 class="fade-in">Start Making Money <span>Today</span></h2>
   <p class="fade-in">Get access to the world's best vendors and launch your reselling business now.</p>
-  <button class="btn-primary fade-in" onclick="buyProduct('bundle', this)" style="font-size:16px;padding:16px 48px;">Get All Vendors — $50</button>
+  <a class="btn-primary fade-in" href="https://whop.com/checkout/plan_J86boNQ1Ir629" style="font-size:16px;padding:16px 48px;">Get All Vendors — $50</a>
 </div>
 
 <!-- FOOTER -->
@@ -549,7 +546,7 @@
 
 <!-- MOBILE STICKY CTA -->
 <div class="mobile-sticky">
-  <button class="btn-primary" onclick="buyProduct('bundle', this)">Get All Vendors — $50</button>
+  <a class="btn-primary" href="https://whop.com/checkout/plan_J86boNQ1Ir629">Get All Vendors — $50</a>
 </div>
 
 <!-- SOCIAL PROOF POPUP -->
@@ -561,32 +558,7 @@
   </div>
 </div>
 
-<div class="error-toast" id="error-toast">Something went wrong. Please try again.</div>
-
 <script>
-  async function buyProduct(productId, btn) {
-    const originalText = btn.textContent;
-    btn.disabled = true;
-    btn.textContent = 'Loading...';
-    try {
-      const res = await fetch('/api/checkout', {
-        method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ product: productId }),
-      });
-      if (!res.ok) throw new Error('Request failed');
-      const data = await res.json();
-      if (data.url) { window.location.href = data.url; return; }
-      throw new Error('No checkout URL');
-    } catch {
-      btn.disabled = false;
-      btn.textContent = originalText;
-      const toast = document.getElementById('error-toast');
-      toast.style.display = 'block';
-      setTimeout(() => { toast.style.display = 'none'; }, 4000);
-    }
-  }
-
   function toggleMenu() {
     document.getElementById('mobile-menu').classList.toggle('open');
   }
