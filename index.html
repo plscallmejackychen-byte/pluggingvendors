@@ -57,8 +57,6 @@
   .hero-btns { display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; margin-bottom: 48px; }
   .btn-primary { background: var(--gold); color: #000; border: none; border-radius: 10px; padding: 14px 32px; font-size: 15px; font-weight: 800; cursor: pointer; transition: background 0.2s, transform 0.15s; font-family: inherit; display: inline-block; text-decoration: none; text-align: center; }
   .btn-primary:hover:not(:disabled) { background: var(--gold-light); transform: translateY(-1px); }
-  .btn-secondary { background: transparent; color: var(--text-2); border: 1px solid #2a2a2a; border-radius: 10px; padding: 14px 28px; font-size: 15px; font-weight: 600; cursor: pointer; transition: border-color 0.2s, color 0.2s; font-family: inherit; text-decoration: none; display: inline-flex; align-items: center; }
-  .btn-secondary:hover { border-color: var(--gold-border); color: var(--gold); }
 
   /* STATS */
   .stats { display: flex; justify-content: center; gap: 0; flex-wrap: wrap; border: 1px solid var(--border); border-radius: 16px; max-width: 700px; margin: 0 auto 0; background: var(--bg-2); overflow: hidden; }
@@ -111,24 +109,6 @@
   .btn-bundle:disabled { opacity: 0.6; cursor: not-allowed; }
   .bundle-guarantee { color: #555; font-size: 12px; margin-top: 12px; }
 
-  /* INDIVIDUAL */
-  .individual-header { text-align: center; margin-bottom: 28px; }
-  .individual-header h3 { font-size: 22px; font-weight: 800; letter-spacing: -0.3px; }
-  .individual-header p { color: var(--text-3); font-size: 14px; margin-top: 6px; }
-  .product-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 16px; }
-  .product-card { background: var(--bg-2); border: 1px solid var(--border); border-radius: 16px; overflow: hidden; transition: border-color 0.2s, transform 0.2s; cursor: pointer; }
-  .product-card:hover { border-color: var(--gold-border); transform: translateY(-2px); }
-  .product-img { width: 100%; height: 160px; background: #000; display: flex; align-items: center; justify-content: center; font-size: 52px; position: relative; overflow: hidden; }
-  .product-img img { width: 100%; height: 100%; object-fit: contain; display: block; padding: 8px; }
-  .product-body { padding: 16px; }
-  .sale-badge { background: var(--gold-dim); color: var(--gold); font-size: 10px; font-weight: 700; padding: 3px 10px; border-radius: 20px; display: inline-block; margin-bottom: 8px; border: 1px solid var(--gold-border); text-transform: uppercase; letter-spacing: 0.5px; }
-  .product-name { font-size: 15px; font-weight: 700; margin-bottom: 10px; }
-  .price-row { display: flex; align-items: center; gap: 8px; margin-bottom: 14px; }
-  .price-new { font-size: 20px; font-weight: 900; color: var(--gold); letter-spacing: -0.5px; }
-  .price-old { font-size: 14px; color: #333; text-decoration: line-through; }
-  .btn-buy { width: 100%; background: #111; color: var(--text); border: 1px solid var(--border); border-radius: 8px; padding: 10px; font-size: 13px; font-weight: 700; cursor: pointer; transition: background 0.2s, border-color 0.2s; font-family: inherit; display: inline-block; text-decoration: none; text-align: center; box-sizing: border-box; }
-  .btn-buy:hover:not(:disabled) { background: var(--gold); color: #000; border-color: var(--gold); }
-  .btn-buy:disabled { opacity: 0.6; cursor: not-allowed; }
 
   /* TRUST BADGES */
   .trust-section { background: var(--bg-1); border-top: 1px solid #111; border-bottom: 1px solid #111; padding: 40px 24px; }
@@ -223,14 +203,14 @@
     <span>✅ Instant Access After Purchase</span>
     <span>🌍 Ships Worldwide</span>
     <span>⭐ Rated 4.98/5 Stars</span>
-    <span>🔒 Whop Secured Checkout</span>
+    <span>🔒 Gumroad Secured Checkout</span>
     <span>⭐ 11,000+ Happy Customers</span>
     <span>💰 Vendors That Generated $100K/Month</span>
     <span>🔥 Best Vendors In The Game</span>
     <span>✅ Instant Access After Purchase</span>
     <span>🌍 Ships Worldwide</span>
     <span>⭐ Rated 4.98/5 Stars</span>
-    <span>🔒 Whop Secured Checkout</span>
+    <span>🔒 Gumroad Secured Checkout</span>
   </div>
 </div>
 
@@ -241,7 +221,7 @@
     <a href="#how-it-works">How It Works</a>
     <a href="#reviews">Reviews</a>
     <a href="#faq">FAQ</a>
-    <a class="nav-cta" href="https://pluggingresell.gumroad.com/l/yulpg">Get Access — $50</a>
+    <a class="nav-cta" href="https://pluggingresell.gumroad.com/l/yulpg">Get Access — $19.99</a>
   </div>
   <div class="hamburger" onclick="toggleMenu()" id="hamburger">
     <span></span><span></span><span></span>
@@ -260,8 +240,7 @@
   <h1>The Vendors That<br>Made Us <span>$100K/Month</span></h1>
   <p class="hero-sub">Get instant access to the world's best wholesale suppliers. Trusted by thousands of resellers globally.</p>
   <div class="hero-btns">
-    <a class="btn-primary" href="https://pluggingresell.gumroad.com/l/yulpg">Get All Vendors — $50</a>
-    <a class="btn-secondary" href="#vendors">View Individual Vendors</a>
+    <a class="btn-primary" href="https://pluggingresell.gumroad.com/l/yulpg">Get All Vendors — $19.99</a>
   </div>
   <div class="stats">
     <div class="stat"><div class="stat-num">11K+</div><div class="stat-label">Happy Customers</div></div>
@@ -295,7 +274,7 @@
     <div class="step-card fade-in" data-step="Step 1">
       <div class="step-icon">🛒</div>
       <h3>Purchase a Vendor</h3>
-      <p>Choose from individual vendor contacts or grab the full bundle for maximum savings. Secure checkout powered by Whop.</p>
+      <p>Get the full All-Access Vendor Pack in one purchase. Secure checkout powered by Gumroad.</p>
     </div>
     <div class="step-card fade-in" data-step="Step 2">
       <div class="step-icon">📧</div>
@@ -317,27 +296,27 @@
     <div class="trust-badge"><span class="icon">⚡</span> Instant Email Delivery</div>
     <div class="trust-badge"><span class="icon">🌍</span> Worldwide Suppliers</div>
     <div class="trust-badge"><span class="icon">⭐</span> 4.98 / 5 Star Rating</div>
-    <div class="trust-badge"><span class="icon">💳</span> Whop Secured</div>
+    <div class="trust-badge"><span class="icon">💳</span> Gumroad Secured</div>
   </div>
 </div>
 
 <!-- PRODUCTS -->
 <div class="products-section" id="vendors">
   <div class="section-header fade-in" style="padding-top: 56px;">
-    <div class="section-eyebrow">Our Products</div>
-    <div class="section-title">Choose Your Vendor</div>
-    <div class="section-sub">Individual contacts or grab them all at 75% off</div>
+    <div class="section-eyebrow">Our Product</div>
+    <div class="section-title">The All-Access Vendor Pack</div>
+    <div class="section-sub">One purchase. Every vendor. Instant delivery.</div>
   </div>
 
   <div class="bundle-card fade-in">
     <span class="best-deal-badge">🏆 Best Deal</span>
-    <h3>All Vendor Bundle</h3>
+    <h3>All-Access Vendor Pack</h3>
     <p class="tagline">Everything you need to build a full reselling empire</p>
     <div class="bundle-price-row">
-      <span class="bundle-price">$50</span>
+      <span class="bundle-price">$19.99</span>
       <span class="bundle-old">$200</span>
     </div>
-    <div class="bundle-save">You save $150 (75% off)</div>
+    <div class="bundle-save">You save $180 (90% off)</div>
     <div class="bundle-features">
       <div class="bundle-feature"><span class="check">✦</span> Jewelry Vendor</div>
       <div class="bundle-feature"><span class="check">✦</span> Watch Vendor</div>
@@ -350,86 +329,6 @@
     </div>
     <a class="btn-bundle" href="https://pluggingresell.gumroad.com/l/yulpg">BUY NOW — GET INSTANT ACCESS</a>
     <p class="bundle-guarantee">🔒 Secure payment · Instant delivery · All 8 vendors included</p>
-  </div>
-
-  <div class="individual-header fade-in">
-    <h3>Individual Vendors</h3>
-    <p>$20 each — Instant delivery to your email</p>
-  </div>
-
-  <div class="product-grid">
-    <div class="product-card fade-in">
-      <div class="product-img"><img src="/images/jewelry.jpeg" alt="Jewelry Vendor"></div>
-      <div class="product-body">
-        <span class="sale-badge">50% Off</span>
-        <div class="product-name">Jewelry Vendor</div>
-        <div class="price-row"><span class="price-new">$20</span><span class="price-old">$40</span></div>
-        <a class="btn-buy" href="https://whop.com/checkout/plan_gAq6V3lFiS7dN">Buy Now</a>
-      </div>
-    </div>
-    <div class="product-card fade-in">
-      <div class="product-img"><img src="/images/watch.jpeg" alt="Moissanite Watch Vendor"></div>
-      <div class="product-body">
-        <span class="sale-badge">50% Off</span>
-        <div class="product-name">Moissanite Watch Vendor</div>
-        <div class="price-row"><span class="price-new">$20</span><span class="price-old">$40</span></div>
-        <a class="btn-buy" href="https://whop.com/checkout/plan_66tMQ0MZh6Yxk">Buy Now</a>
-      </div>
-    </div>
-    <div class="product-card fade-in">
-      <div class="product-img"><img src="/images/shoes.jpeg" alt="Shoe Vendor"></div>
-      <div class="product-body">
-        <span class="sale-badge">50% Off</span>
-        <div class="product-name">Shoe Vendor</div>
-        <div class="price-row"><span class="price-new">$20</span><span class="price-old">$40</span></div>
-        <a class="btn-buy" href="https://whop.com/checkout/plan_66vjQeaIZ1FJr">Buy Now</a>
-      </div>
-    </div>
-    <div class="product-card fade-in">
-      <div class="product-img"><img src="/images/clothing.jpeg" alt="Clothing Vendor"></div>
-      <div class="product-body">
-        <span class="sale-badge">50% Off</span>
-        <div class="product-name">Clothing Vendor</div>
-        <div class="price-row"><span class="price-new">$20</span><span class="price-old">$40</span></div>
-        <a class="btn-buy" href="https://whop.com/checkout/plan_DJzZQ192wdazW">Buy Now</a>
-      </div>
-    </div>
-    <div class="product-card fade-in">
-      <div class="product-img"><img src="/images/supplement.png" alt="Supplement Vendor"></div>
-      <div class="product-body">
-        <span class="sale-badge">50% Off</span>
-        <div class="product-name">Supplement Vendor</div>
-        <div class="price-row"><span class="price-new">$20</span><span class="price-old">$40</span></div>
-        <a class="btn-buy" href="https://whop.com/checkout/plan_IZygm4OnR9Pvb">Buy Now</a>
-      </div>
-    </div>
-    <div class="product-card fade-in">
-      <div class="product-img"><img src="/images/glasses.jpeg" alt="Glasses Vendor"></div>
-      <div class="product-body">
-        <span class="sale-badge">50% Off</span>
-        <div class="product-name">Glasses Vendor</div>
-        <div class="price-row"><span class="price-new">$20</span><span class="price-old">$40</span></div>
-        <a class="btn-buy" href="https://whop.com/checkout/plan_Va2BvVYz6xfLW">Buy Now</a>
-      </div>
-    </div>
-    <div class="product-card fade-in">
-      <div class="product-img"><img src="/images/cologne.jpeg" alt="Cologne Vendor"></div>
-      <div class="product-body">
-        <span class="sale-badge">50% Off</span>
-        <div class="product-name">Cologne Vendor</div>
-        <div class="price-row"><span class="price-new">$20</span><span class="price-old">$40</span></div>
-        <a class="btn-buy" href="https://whop.com/checkout/plan_MDDSLdmYSqmoW">Buy Now</a>
-      </div>
-    </div>
-    <div class="product-card fade-in">
-      <div class="product-img"><img src="/images/labubu.jpeg" alt="Labubu Vendor"></div>
-      <div class="product-body">
-        <span class="sale-badge">50% Off</span>
-        <div class="product-name" style="display:flex;align-items:center;gap:8px;">Labubu Vendor <span style="background:#1a1a2e;color:#a78bfa;border:1px solid #a78bfa44;font-size:10px;font-weight:700;padding:2px 8px;border-radius:20px;white-space:nowrap;">📲 Scannable</span></div>
-        <div class="price-row"><span class="price-new">$20</span><span class="price-old">$40</span></div>
-        <a class="btn-buy" href="https://whop.com/checkout/plan_GHAia3k7YGqvD">Buy Now</a>
-      </div>
-    </div>
   </div>
 </div>
 
@@ -512,10 +411,10 @@
 <!-- PAYMENT -->
 <div class="payment-section fade-in">
   <div class="payment-title">100% Secure Checkout</div>
-  <div class="payment-sub">Your payment is encrypted and processed securely by Whop</div>
+  <div class="payment-sub">Your payment is encrypted and processed securely by Gumroad</div>
   <div class="payment-icons">
     <span class="payment-pill">💳 Credit &amp; Debit</span>
-    <span class="payment-pill">🔒 Whop Secure</span>
+    <span class="payment-pill">🔒 Gumroad Secure</span>
     <span class="payment-pill">🍎 Apple Pay</span>
     <span class="payment-pill">🅖 Google Pay</span>
     <span class="payment-pill">📦 Instant Delivery</span>
@@ -526,7 +425,7 @@
 <div class="cta-section">
   <h2 class="fade-in">Start Making Money <span>Today</span></h2>
   <p class="fade-in">Get access to the world's best vendors and launch your reselling business now.</p>
-  <a class="btn-primary fade-in" href="https://pluggingresell.gumroad.com/l/yulpg" style="font-size:16px;padding:16px 48px;">Get All Vendors — $50</a>
+  <a class="btn-primary fade-in" href="https://pluggingresell.gumroad.com/l/yulpg" style="font-size:16px;padding:16px 48px;">Get All Vendors — $19.99</a>
 </div>
 
 <!-- FOOTER -->
@@ -546,7 +445,7 @@
 
 <!-- MOBILE STICKY CTA -->
 <div class="mobile-sticky">
-  <a class="btn-primary" href="https://pluggingresell.gumroad.com/l/yulpg">Get All Vendors — $50</a>
+  <a class="btn-primary" href="https://pluggingresell.gumroad.com/l/yulpg">Get All Vendors — $19.99</a>
 </div>
 
 <!-- SOCIAL PROOF POPUP -->
@@ -565,13 +464,11 @@
 
   // Social proof popup
   const names = ["Jordan M.","Aisha T.","Marcus L.","Destiny R.","Chris P.","Nadia S.","Jaylen K.","Brianna W.","Devon C.","Zara H."];
-  const popupProducts = ["All Vendor Bundle","Jewelry Vendor","Shoe Vendor","Clothing Vendor","Watch Vendor","Supplement Vendor","Labubu Vendor"];
   function showPopup() {
     const popup = document.getElementById('popup');
     const name = names[Math.floor(Math.random() * names.length)];
-    const prod = popupProducts[Math.floor(Math.random() * popupProducts.length)];
     popup.querySelector('strong').textContent = name;
-    popup.querySelector('.popup-text').innerHTML = `<strong style="color:var(--gold)">${name}</strong> just purchased the ${prod}!<div class="popup-time">Just now</div>`;
+    popup.querySelector('.popup-text').innerHTML = `<strong style="color:var(--gold)">${name}</strong> just purchased the All-Access Vendor Pack!<div class="popup-time">Just now</div>`;
     popup.style.display = 'flex';
     setTimeout(() => { popup.style.display = 'none'; }, 4500);
   }
